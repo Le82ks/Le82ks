@@ -4,8 +4,19 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Systems+%26+Low-Level+Developer;C+%2F+C%2B%2B+%26+Python+%7C+Linux+%26+Network+Internals;Building+Tools+From+Scratch" alt="Typing SVG" />
 
-<img src="613573ed0b756598d81b8783f422e2cc.jpg" width="100%" alt="Dev.Basil Banner" />
+<div align="center">
 
+<img src="Drafts%20in%20progress.png" width="100%" alt="Drafts in Progress" />
+
+</div>
+
+---
+
+### Work & Drafts
+* **Systems & Low-Level:** Linux internals, processes, and low-level system tooling in C, C++, and Python.
+* **Keseper Linux:** Custom Arch-based environment and system utilities under active work.
+* **Books & Research (In Progress):** Ongoing technical writing drafts and book outlines developed over time.
+* 
 [![C](https://img.shields.io/badge/C-111827?style=for-the-badge&logo=c&logoColor=38BDF8)](https://github.com/Le82ks)
 [![C++](https://img.shields.io/badge/C++-111827?style=for-the-badge&logo=cplusplus&logoColor=38BDF8)](https://github.com/Le82ks)
 [![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=FACC15)](https://github.com/Le82ks)
