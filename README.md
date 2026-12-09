@@ -22,9 +22,8 @@
 ![Python](https://img.shields.io/badge/PYTHON-0D1117?style=for-the-badge&logo=python&logoColor=E3B341)
 ![Linux](https://img.shields.io/badge/LINUX-0D1117?style=for-the-badge&logo=linux&logoColor=F0F6FC)
 ![Arch Linux](https://img.shields.io/badge/ARCH%20LINUX-0D1117?style=for-the-badge&logo=archlinux&logoColor=1793D1)
-![Kali Linux](https://img.shields.io/badge/KALI%20LINUX-0D1117?style=for-the-badge&logo=kalilinux&logoColor=557C94)
 ![GNU Bash](https://img.shields.io/badge/BASH-0D1117?style=for-the-badge&logo=gnubash&logoColor=4EAA25)
-![Git](https://img.shields.io/badge/GIT-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=F0F6FC)
 ![Red Team](https://img.shields.io/badge/RED%20TEAM-0D1117?style=for-the-badge&logo=protonmail&logoColor=F85149)
 
 ### Focus
