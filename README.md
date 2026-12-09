@@ -3,12 +3,7 @@
 # Dev.Basil
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Systems+%26+Low-Level+Developer;C+%2F+C%2B%2B+%26+Python+%7C+Linux+%26+Network+Internals;Building+Tools+From+Scratch" alt="Typing SVG" />
-
-<br>
-
-> *"عَلَى قَدْرِ أَهْلِ العَزْمِ تَأْتِي العَزَائِمُ ... وَتَأْتِي عَلَى قَدْرِ الكِرَامِ المَكَارِمُ"*
-
-<br>
+![Uploading image.png…]()
 
 [![C](https://img.shields.io/badge/C-111827?style=for-the-badge&logo=c&logoColor=38BDF8)](https://github.com/Le82ks)
 [![C++](https://img.shields.io/badge/C++-111827?style=for-the-badge&logo=cplusplus&logoColor=38BDF8)](https://github.com/Le82ks)
